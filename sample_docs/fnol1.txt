@@ -1,0 +1,41 @@
+Policy Number: POL123456
+
+Policyholder Name: John Doe
+
+Effective Dates: 01-Jan-2025 to 31-Dec-2025
+
+Incident Date: 15-Jul-2026
+
+Incident Time: 02:30 PM
+
+Location: Hyderabad
+
+Description:
+Vehicle collided with another car at a traffic signal.
+
+Claimant:
+John Doe
+
+Third Parties:
+Rahul Sharma
+
+Contact Details:
+9876543210
+
+Asset Type:
+Car
+
+Asset ID:
+TS09AB1234
+
+Estimated Damage:
+18000
+
+Claim Type:
+Vehicle
+
+Attachments:
+photos.pdf
+
+Initial Estimate:
+18000

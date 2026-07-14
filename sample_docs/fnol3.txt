@@ -1,0 +1,41 @@
+Policy Number: POL999999
+
+Policyholder Name: David Miller
+
+Effective Dates: 01-Jan-2025 to 31-Dec-2025
+
+Incident Date: 05-Jul-2026
+
+Incident Time: 07:30 PM
+
+Location: Chennai
+
+Description:
+Driver suffered severe injuries after collision.
+
+Claimant:
+David Miller
+
+Third Parties:
+Truck Driver
+
+Contact Details:
+9998887776
+
+Asset Type:
+Car
+
+Asset ID:
+TN10XY1234
+
+Estimated Damage:
+50000
+
+Claim Type:
+Injury
+
+Attachments:
+medical.pdf
+
+Initial Estimate:
+50000
